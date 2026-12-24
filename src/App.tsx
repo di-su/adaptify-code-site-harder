@@ -1,11 +1,17 @@
 import type { ComponentType } from 'react'
 import { Link, Route, Routes } from 'react-router-dom'
 import Contact from './pages/Contact'
+import Emergency from './pages/Emergency'
 import Home from './pages/Home'
 import Services from './pages/Services'
 import routes from './routes.json'
 
-const pages: Record<string, ComponentType> = { '/': Home, '/services': Services, '/contact': Contact }
+const pages: Record<string, ComponentType> = {
+  '/': Home,
+  '/services': Services,
+  '/emergency-appointments': Emergency,
+  '/contact': Contact,
+}
 
 export default function App() {
   return (
