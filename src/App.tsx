@@ -1,13 +1,17 @@
 import { useEffect, type ComponentType } from 'react'
 import { Link, Route, Routes, useLocation } from 'react-router-dom'
+import Articles from './pages/Articles'
 import Contact from './pages/Contact'
 import Home from './pages/Home'
 import Services from './pages/Services'
+import TeethWhitening from './pages/TeethWhitening'
 import routes from './routes.json'
 
 const pages: Record<string, ComponentType> = {
   '/': Home,
   '/services': Services,
+  '/articles': Articles,
+  '/articles/teeth-whitening-at-home-vs-at-the-dentist': TeethWhitening,
   '/contact': Contact,
 }
 
