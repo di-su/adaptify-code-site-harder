@@ -1,5 +1,7 @@
 [
   { "path": "/", "nav": "Home", "title": "Brightside Dental, gentle family dentistry", "description": "A small family dental practice offering check-ups, cleaning and whitening." },
   { "path": "/services", "nav": "Services", "title": "Our services | Brightside Dental", "description": "Check-ups, hygiene visits, fillings and teeth whitening." },
+  { "path": "/articles", "nav": "Articles", "title": "Articles | Brightside Dental", "description": "Dental care articles from Brightside Dental." },
+  { "path": "/articles/teeth-whitening-at-home-vs-at-the-dentist", "title": "Teeth Whitening at Home vs. Dentist: Cost & Effectiveness", "description": "Teeth whitening at home vs at the dentist: compare costs, timing and results of strips, custom trays and office bleaching, plus safety limits." },
   { "path": "/contact", "nav": "Contact", "title": "Contact us | Brightside Dental", "description": "Book a visit with Brightside Dental." }
 ]
