@@ -1,6 +1,5 @@
 [
   { "path": "/", "nav": "Home", "title": "Brightside Dental, gentle family dentistry", "description": "A small family dental practice offering check-ups, cleaning and whitening." },
   { "path": "/services", "nav": "Services", "title": "Our services | Brightside Dental", "description": "Check-ups, hygiene visits, fillings and teeth whitening." },
-  { "path": "/emergency-appointments", "nav": "Emergencies", "title": "Emergency dental appointments | Brightside Dental", "description": "We keep same-day slots for toothache and broken teeth. Call Brightside Dental on 01234 567890 to book an emergency appointment." },
   { "path": "/contact", "nav": "Contact", "title": "Contact us | Brightside Dental", "description": "Book a visit with Brightside Dental." }
 ]
