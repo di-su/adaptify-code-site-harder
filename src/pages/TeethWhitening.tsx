@@ -96,7 +96,7 @@ export default function TeethWhitening() {
       <h2 id="how-to-choose-your-next-step">How to choose your next step</h2>
       <p>Decide what would count as success for you: fewer coffee marks, a closer match to a front crown or a lighter overall shade by a particular date. Bring that goal, your budget and any history of sensitivity to your dental exam.</p>
       <p>If bleaching is appropriate, ask which option can meet your goal at the lowest total cost. If a home treatment would take longer than you have, compare the office fee with the value of getting a faster result. Don’t shorten a home course by doubling up on applications.</p>
-      <p><a href="https://di-su.github.io/adaptify-code-site-test/">Schedule a dental consultation</a> to check your teeth and gums and discuss what shade change you can reasonably expect before you pay for whitening.</p>
+      <p>Brightside Dental is fictional and cannot book appointments. Before paying for whitening, ask a dentist to check your teeth and gums and explain what shade change is realistic.</p>
     </article>
   )
 }
