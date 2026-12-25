@@ -1,5 +1,5 @@
 [
   { "path": "/", "nav": "Home", "title": "Brightside Dental, gentle family dentistry", "description": "A small family dental practice offering check-ups, cleaning and whitening." },
   { "path": "/services", "nav": "Services", "title": "Our services | Brightside Dental", "description": "Check-ups, hygiene visits, fillings and teeth whitening." },
-  { "path": "/contact", "nav": "Contact", "title": "Contact us | Brightside Dental", "description": "Book a visit with Brightside Dental." }
+  { "path": "/contact", "nav": "Contact", "title": "Contact us | Brightside Dental", "description": "Brightside Dental is a fictional practice. These example contact details cannot be used to book dental care." }
 ]
